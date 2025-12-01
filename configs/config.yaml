@@ -1,0 +1,18 @@
+# Eino框架应用配置文件
+
+# 模型配置
+model:
+  provider: "openai"
+  name: "gpt-3.5-turbo"
+  api_key: "your-api-key-here"
+  base_url: "https://api.openai.com/v1"
+
+# 服务器配置
+server:
+  port: 8080
+  host: "localhost"
+
+# 日志配置
+log:
+  level: "info"
+  format: "json"
